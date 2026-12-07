@@ -3,116 +3,197 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>minium — product & operations AI consulting</title>
-  <meta name="description" content="minium is a studio for product & operations AI consulting and building SaaS software, including Foremann.app." />
-  <meta property="og:title" content="minium" />
-  <meta property="og:description" content="Product & operations AI consulting. Building SaaS software, including Foremann.app." />
+  <title>minium | Less busywork for small teams in Saline and Ann Arbor</title>
+  <meta name="description" content="I help owner-led businesses with 5 to 30 people find the hours lost to copy-paste, follow-ups and spreadsheets, then build simple tools that take that work off your plate." />
+  <meta property="og:title" content="minium | Less busywork for small teams in Saline and Ann Arbor" />
+  <meta property="og:description" content="Book a free 30-minute checkup." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://miniumco.com" />
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%E2%97%8B%3C/text%3E%3C/svg%3E" />
+  <meta property="og:image" content="https://miniumco.com/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath d='M18 80V28M18 45C24 24 50 24 50 46V80M50 46C56 24 82 24 82 46V80' fill='none' stroke='%231F5F4A' stroke-width='13'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" />
   <style>
     :root {
       --bg: #fafaf7;
-      --ink: #111;
+      --ink: #111111;
       --muted: #5b5b58;
-      --rule: #e6e6df;
-      --accent: #111;
+      --rule: #e6e5df;
+      --accent: #1f5f4a;
+      --accent-hover: #174a3a;
     }
     * { box-sizing: border-box; }
     html, body { margin: 0; padding: 0; }
     body {
       background: var(--bg);
       color: var(--ink);
-      font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Inter", "Helvetica Neue", Arial, sans-serif;
-      font-size: 17px;
-      line-height: 1.55;
+      font-family: "Inter", ui-sans-serif, -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+      font-size: 18px;
+      line-height: 1.6;
       -webkit-font-smoothing: antialiased;
       text-rendering: optimizeLegibility;
     }
-    .wrap {
-      max-width: 680px;
-      margin: 0 auto;
-      padding: 88px 28px 96px;
-    }
-    header { margin-bottom: 56px; }
-    .mark {
-      font-weight: 600;
-      letter-spacing: -0.01em;
-      font-size: 17px;
-    }
-    h1 {
-      font-size: 38px;
-      line-height: 1.18;
-      letter-spacing: -0.025em;
-      font-weight: 600;
-      margin: 0 0 20px;
-    }
-    .lede {
-      font-size: 19px;
-      color: var(--muted);
-      margin: 0 0 48px;
-      max-width: 56ch;
-    }
-    section { padding: 28px 0; border-top: 1px solid var(--rule); }
-    section:last-of-type { border-bottom: 1px solid var(--rule); }
-    h2 {
-      font-size: 13px;
-      text-transform: uppercase;
-      letter-spacing: 0.12em;
-      color: var(--muted);
-      font-weight: 600;
-      margin: 0 0 12px;
-    }
-    section p { margin: 0 0 10px; }
-    section p:last-child { margin-bottom: 0; }
-    a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+    h1, h2, h3, p { margin: 0; }
+    h1, h2, h3, strong { font-weight: 600; }
+    h1, h2, h3 { line-height: 1.15; }
+    h1 { font-size: 48px; letter-spacing: -0.025em; text-wrap: balance; }
+    h2 { font-size: 28px; letter-spacing: -0.02em; text-wrap: balance; }
+    h3 { font-size: 18px; }
+    a { color: var(--accent); text-underline-offset: 3px; text-decoration-thickness: 1px; }
     a:hover { text-decoration-thickness: 2px; }
-    footer {
-      margin-top: 56px;
-      color: var(--muted);
-      font-size: 14px;
-      display: flex;
-      justify-content: space-between;
-      gap: 16px;
-      flex-wrap: wrap;
+
+    .wide, .text { margin: 0 auto; padding: 0 20px; }
+    .wide { max-width: 1000px; } /* 960px of content */
+    .text { max-width: 680px; }  /* 640px of content */
+
+    header { position: sticky; top: 0; background: var(--bg); border-bottom: 1px solid var(--rule); }
+    header .wide { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-top: 16px; padding-bottom: 16px; }
+    .mark { font-weight: 600; letter-spacing: -0.01em; }
+
+    .button {
+      display: inline-block;
+      background: var(--accent);
+      color: #fff;
+      font-size: 16px;
+      font-weight: 600;
+      line-height: 20px;
+      padding: 14px 24px;
+      border-radius: 8px;
+      text-align: center;
+      text-decoration: none;
     }
-    @media (max-width: 520px) {
-      .wrap { padding: 56px 22px 72px; }
-      h1 { font-size: 30px; }
-      .lede { font-size: 17px; }
+    .button:hover { background: var(--accent-hover); }
+    .short { display: none; }
+
+    section { padding: 96px 0; }
+    section + section { border-top: 1px solid var(--rule); }
+    .label {
+      font-size: 13px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--muted);
+      margin-bottom: 16px;
+    }
+    .centered { text-align: center; max-width: 800px; }
+    .sub { max-width: 640px; margin: 24px auto 32px; }
+    .small { font-size: 14px; color: var(--muted); margin-top: 16px; }
+
+    .grid { list-style: none; margin: 32px 0 0; padding: 0; display: grid; gap: 24px; }
+    .examples { grid-template-columns: repeat(2, 1fr); }
+    .steps { grid-template-columns: repeat(3, 1fr); }
+    .card { background: #fff; border: 1px solid var(--rule); border-radius: 12px; padding: 24px; display: flex; flex-direction: column; gap: 8px; }
+    .price { margin-top: auto; padding-top: 16px; font-weight: 600; }
+
+    .about p + p { margin-top: 16px; }
+    .about h2 { margin-bottom: 24px; }
+
+    footer { border-top: 1px solid var(--rule); padding: 32px 0 48px; font-size: 14px; color: var(--muted); }
+    footer p + p { margin-top: 8px; }
+
+    @media (max-width: 767px) {
+      body { font-size: 17px; }
+      h1 { font-size: 34px; }
+      h2 { font-size: 24px; }
+      section { padding: 64px 0; }
+      .examples, .steps { grid-template-columns: 1fr; }
+      main .button { display: block; padding-top: 16px; padding-bottom: 16px; }
+      header .button { min-height: 48px; padding-top: 14px; padding-bottom: 14px; }
+      .long { display: none; }
+      .short { display: inline; }
     }
   </style>
 </head>
 <body>
-  <main class="wrap">
-    <header>
+  <!-- Every button uses the same booking link. Replace all three when the booking page exists. -->
+  <header>
+    <div class="wide">
       <div class="mark">minium</div>
-    </header>
+      <a class="button" href="mailto:hello@miniumco.com?subject=Free%2030-minute%20checkup"><span class="long">Book a free checkup</span><span class="short">Book a checkup</span></a>
+    </div>
+  </header>
 
-    <h1>A small studio for product, operations, and AI.</h1>
-    <p class="lede">
-      We help teams put AI to work on the unglamorous parts of their business — and we build SaaS software of our own.
-    </p>
-
+  <main>
     <section>
-      <h2>Consulting</h2>
-      <p>Product &amp; operations AI consulting for companies that want fewer demos and more shipped workflows. We embed, find the highest-leverage processes, and turn them into systems that actually run.</p>
+      <div class="wide centered">
+        <h1>Less busywork for small teams in Saline and Ann&nbsp;Arbor.</h1>
+        <p class="sub">I help owner-led businesses with 5 to 30 people find the hours lost to copy-paste, follow-ups and spreadsheets, then build simple tools that take that work off your plate.</p>
+        <a class="button" href="mailto:hello@miniumco.com?subject=Free%2030-minute%20checkup">Book a free 30-minute checkup</a>
+        <p class="small">No pitch deck. You’ll leave with 2 or 3 ideas you can use either way.</p>
+      </div>
     </section>
 
     <section>
-      <h2>Software</h2>
-      <p>We build SaaS for industries that the rest of tech tends to skip. Our first product is <a href="https://foremann.app">Foremann</a> — an AI dispatcher and operations brain for trade businesses.</p>
+      <div class="wide">
+        <p class="label">What I fix</p>
+        <h2>If your team spends hours on this, I can probably help.</h2>
+        <ul class="grid examples">
+          <li class="card">
+            <h3>Know what each item really costs.</h3>
+            <p>Recipe and product costing that updates when your supplier prices change.</p>
+          </li>
+          <li class="card">
+            <h3>Stop losing leads.</h3>
+            <p>Every inquiry gets a reply and a follow-up, even when you’re busy on a job.</p>
+          </li>
+        </ul>
+      </div>
     </section>
 
     <section>
-      <h2>Contact</h2>
-      <p><a href="mailto:hello@miniumco.com">hello@miniumco.com</a></p>
+      <div class="wide">
+        <p class="label">How it works</p>
+        <h2>Start small. Only keep going if it’s working.</h2>
+        <ol class="grid steps">
+          <li class="card">
+            <p class="label">Step 1</p>
+            <h3>Free checkup</h3>
+            <p>A 30-minute call. I look at how your team spends its week and point out 2 or 3 things worth fixing.</p>
+            <p class="price">Free</p>
+          </li>
+          <li class="card">
+            <p class="label">Step 2</p>
+            <h3>Fixed build</h3>
+            <p>I build one tool or workflow, set it up with your team and make sure it runs. Fixed scope, fixed price.</p>
+            <p class="price">Priced per project</p>
+          </li>
+          <li class="card">
+            <p class="label">Step 3</p>
+            <h3>Monthly support</h3>
+            <p>I keep it running, fix what breaks, and add the next improvement each month.</p>
+            <p class="price">Priced monthly</p>
+          </li>
+        </ol>
+      </div>
     </section>
 
-    <footer>
-      <span>© Minium LLC · Founded by Bo Zhu</span>
-      <span>Made in small batches.</span>
-    </footer>
+    <section>
+      <div class="text about">
+        <p class="label">About me</p>
+        <h2>Hi, I’m Bo.</h2>
+        <p>I live in Saline and I’ve spent years in product and operations at software companies, turning messy processes into tools people actually use. I started minium to bring that to local businesses that don’t have an IT team.</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="wide centered">
+        <h2>Want a second set of eyes on your week?</h2>
+        <p class="sub">Book a free 30-minute checkup. We can do it as a video call.</p>
+        <a class="button" href="mailto:hello@miniumco.com?subject=Free%2030-minute%20checkup">Book a free checkup</a>
+        <p class="small">or email <a href="mailto:hello@miniumco.com">hello@miniumco.com</a></p>
+      </div>
+    </section>
   </main>
+
+  <footer>
+    <div class="wide">
+      <p>© Minium LLC · Saline, Michigan · <a href="mailto:hello@miniumco.com">hello@miniumco.com</a></p>
+      <p>Also from minium: <a href="https://foremann.app">Foremann</a>, follow-up software for trade businesses.</p>
+    </div>
+  </footer>
 </body>
 </html>
